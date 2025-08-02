@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Connecting to PUBG Server...</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background"></div>
+  <div class="main-container">
+    <h1>PUBG UC Carding Tool</h1>
+
+    <div class="input-section">
+      <input type="text" id="pubgId" placeholder="Enter PUBG ID">
+      <select id="serverSelect">
+        <option>Asia</option>
+        <option>Middle East</option>
+        <option>Europe</option>
+        <option>KRJP</option>
+      </select>
+      <div id="playerNameDisplay"></div>
+    </div>
+
+    <div class="uc-options">
+      <button class="uc-btn" onclick="selectUC(60)">60 UC</button>
+      <button class="uc-btn" onclick="selectUC(325)">325 UC</button>
+      <button class="uc-btn" onclick="selectUC(660)">660 UC</button>
+      <button class="uc-btn" onclick="selectUC(1800)">1800 UC</button>
+      <button class="uc-btn" onclick="selectUC(3850)">3850 UC</button>
+      <button class="uc-btn" onclick="selectUC(8100)">8100 UC</button>
+    </div>
+
+    <button id="startBtn" onclick="startCarding()">Start Carding</button>
+    <div id="cooldownTimer" style="display:none">Please wait <span id="timer">30</span>s</div>
+
+    <div class="console" id="consoleLogs"></div>
+    <button id="retryBtn" style="display:none" onclick="retryCarding()">Try Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
